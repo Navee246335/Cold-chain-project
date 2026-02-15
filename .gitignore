@@ -1,0 +1,15 @@
+# KiCad backup & temp
+*.bak
+*.tmp
+*.lock
+_autosave-*
+fp-info-cache
+
+# Fabrication outputs
+*.gbr
+*.drl
+*.zip
+*.gbrjob
+
+# OS files
+desktop.ini
